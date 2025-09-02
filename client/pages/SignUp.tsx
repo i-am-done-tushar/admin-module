@@ -46,7 +46,7 @@ export default function SignUp() {
     } else if (formData.confirmPassword !== formData.password) {
       newErrors.confirmPassword = "Passwords do not match";
     }
-
+// sadasdads
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;
   };
