@@ -51,6 +51,8 @@ export default function SignUp() {
     return Object.keys(newErrors).length === 0;
   };
 
+  // whats up
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
